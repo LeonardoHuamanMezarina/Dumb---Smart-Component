@@ -1,0 +1,8 @@
+<div class="dashboard-container">
+	<div class="dashboard-title">Bienvenido al dashboard</div>
+	<app-alert-message [message]="alertMsg" [type]="alertType"></app-alert-message>
+	<div class="dashboard-cards">
+		<app-user-card [user]="user" (selected)="onUserSelected()"></app-user-card>
+		<app-product-card [product]="product" (add)="onAddToCart()"></app-product-card>
+	</div>
+</div>

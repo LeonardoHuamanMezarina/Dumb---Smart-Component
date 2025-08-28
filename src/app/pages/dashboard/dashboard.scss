@@ -1,0 +1,25 @@
+// Estilos para el dashboard
+.dashboard-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	min-height: 100vh;
+	background: linear-gradient(135deg, #f0f4f8 0%, #e9ecef 100%);
+	padding: 2rem 0;
+}
+
+.dashboard-title {
+	font-size: 2rem;
+	font-weight: 700;
+	color: #2c3e50;
+	margin-bottom: 2rem;
+	letter-spacing: 1px;
+}
+
+.dashboard-cards {
+	display: flex;
+	gap: 2rem;
+	flex-wrap: wrap;
+	justify-content: center;
+}
